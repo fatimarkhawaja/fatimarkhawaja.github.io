@@ -1,45 +1,270 @@
-<!doctype HTML>
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>Cali's Calligrapher</title>
-    <link rel="stylesheet" type= "text/css" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramadan at Stanford</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 </head>
-<img src= "Palette.png"/>
 <body>
-  <h1>Cali's Beautiful Calligraphy</h1>
-  <p> About Cali's Calligraphy:
-      As a softmore in UC Berkeley, Fatima Khawaja decided to work her mind on a start up. She had always had an avid background rep as an amazing <b>artist</b> and wanted to finally put her talent to duty. To sum up, Fatima Khawaja has many artistic talents and will always be available at your service. As you can tell (if your eyes were lingering down below), I have described some basic aspects of my company that may interest you sooner or later...</p>
-      
-    <h3 class="subheading">Description:</h3>
-    <p>Customers need calligraphy in a specified language</p> 
+    <!-- Header -->
+    <header class="app-header">
+        <div class="header-content">
+            <h1 class="header-title">RAMADAN AT STANFORD</h1>
+            <p class="header-arabic">رمضان في ستانفورد</p>
+        </div>
+    </header>
 
-<h3 class="subheading">Solution:</h3>
-    <p>I make the calligraphy specifically as you've requested (in the language you specified)</p>
+    <!-- Navigation Tabs -->
+    <nav class="tab-navigation">
+        <button class="tab-btn active" data-tab="home">Home</button>
+        <button class="tab-btn" data-tab="events">Events</button>
+        <button class="tab-btn" data-tab="get-involved">Get Involved</button>
+        <button class="tab-btn" data-tab="education">Education</button>
+        <button class="tab-btn" data-tab="resources">Resources</button>
+    </nav>
 
-<h3 class="subheading">Business Model:</h3>
-    <p>Sell calligraphy</p>
+    <!-- Main Content -->
+    <main class="app-content">
+        <!-- Home Tab -->
+        <section id="home-tab" class="tab-content active">
+            <div class="widget-container">
+                <!-- Prayer Times Widget -->
+                <div class="widget prayer-times-widget">
+                    <h2 class="widget-title">Prayer Times</h2>
+                    <div id="prayer-times-content">
+                        <div class="prayer-time-row">
+                            <span class="prayer-name">Fajr</span>
+                            <span class="prayer-time" id="fajr-time">--:--</span>
+                        </div>
+                        <div class="prayer-time-row">
+                            <span class="prayer-name">Sunrise</span>
+                            <span class="prayer-time" id="sunrise-time">--:--</span>
+                        </div>
+                        <div class="prayer-time-row">
+                            <span class="prayer-name">Dhuhr</span>
+                            <span class="prayer-time" id="dhuhr-time">--:--</span>
+                        </div>
+                        <div class="prayer-time-row">
+                            <span class="prayer-name">Asr</span>
+                            <span class="prayer-time" id="asr-time">--:--</span>
+                        </div>
+                        <div class="prayer-time-row highlight">
+                            <span class="prayer-name">Maghrib</span>
+                            <span class="prayer-time" id="maghrib-time">--:--</span>
+                        </div>
+                        <div class="prayer-time-row highlight">
+                            <span class="prayer-name">Isha</span>
+                            <span class="prayer-time" id="isha-time">--:--</span>
+                        </div>
+                    </div>
+                    <p class="widget-note">Prayer times for Stanford, CA</p>
+                </div>
 
-<h3 class="subheading">Target Market:</h3>
-    <p>Weddings, Masjids</p>
+                <!-- Dining Locations Widget -->
+                <div class="widget dining-widget">
+                    <h2 class="widget-title">Dining Locations</h2>
+                    <div class="dining-schedule">
+                        <div class="dining-item">
+                            <h3 class="dining-name">Lakeside Dining Hall</h3>
+                            <p class="dining-days">Sunday - Thursday</p>
+                        </div>
+                        <div class="dining-item">
+                            <h3 class="dining-name">Wilbur Dining Hall</h3>
+                            <p class="dining-days">Sunday - Thursday</p>
+                        </div>
+                        <div class="dining-item weekend">
+                            <h3 class="dining-name">Oak Lounge</h3>
+                            <p class="dining-days">Friday - Saturday</p>
+                        </div>
+                    </div>
+                </div>
 
-<h3 class="subheading">Competitive Advantage:</h3>
-    <p>Quick and rare service</p>
+                <!-- Prayer Location Widget -->
+                <div class="widget prayer-location-widget">
+                    <h2 class="widget-title">Prayer Location</h2>
+                    <div class="location-info">
+                        <div class="location-icon">🕌</div>
+                        <h3 class="location-name">Old Union</h3>
+                        <p class="location-details">Maghrib, Isha & Taraweeh prayers</p>
+                    </div>
+                </div>
 
-<h3 class="subheading">Management Team:</h3>
-    <p>Financer and Investor</p>
+                <!-- Today's Food Widget -->
+                <div class="widget todays-food-widget">
+                    <h2 class="widget-title">Today's Cuisine</h2>
+                    <div id="daily-cuisine" class="cuisine-content">
+                        <p class="cuisine-name">Loading...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-<h3 class="subheading">Financial Summary:</h3>
-	<p>$30 (per hour) for regular package-
-		Casual calligraphy: Pre-chosen font, whatever color, invests 3 hours at the most</p>
-	<p>$50 (per hour) for premium package-
-		Custom calligraphy: Whatever font, whatever color, invests 6 hours at the most, other artistic skills available to be availed (painting, drawing, frosting, DIY, e.t.c)</p>
-	<p>$100 (per hour) for deluxe package- 
-		Custom calligraphy: Whatever font, whatever color, available in the range from 1-15 hours, art classes, synchronized dancing with team members for entertainment, other artistic skills available to availed, and custom requests (number listed):</p>
-    <i>(111)111-1111<i>
+        <!-- Events Tab -->
+        <section id="events-tab" class="tab-content">
+            <div class="widget-container">
+                <h2 class="section-title">Special Events</h2>
 
-<h3 class="subheading">Funding Required:</h3>
-	<p>$100:
-		With $100, I will be exposed to a greater variety of pens (excluding the ones I have), and can be more flexible on the font, size, and color of the calligraphy, with a budget in mind (for the better of not over-spending).
-      Visit my website@google.com for more information!</p>
+                <div class="event-widget">
+                    <div class="event-date">March 15</div>
+                    <h3 class="event-title">Opening Night Iftar</h3>
+                    <p class="event-description">Join us for the first community iftar of Ramadan with special guest speaker Dr. Ahmed Hassan discussing spiritual growth during the blessed month.</p>
+                </div>
+
+                <div class="event-widget">
+                    <div class="event-date">March 22</div>
+                    <h3 class="event-title">Quranic Recitation Night</h3>
+                    <p class="event-description">Experience beautiful Quran recitation by renowned Qari Ibrahim from the Bay Area, followed by a community iftar.</p>
+                </div>
+
+                <div class="event-widget">
+                    <div class="event-date">March 29</div>
+                    <h3 class="event-title">Wellness & Spirituality Workshop</h3>
+                    <p class="event-description">Sister Amina Khan will lead an interactive session on maintaining physical and spiritual wellness during Ramadan.</p>
+                </div>
+
+                <div class="event-widget">
+                    <div class="event-date">April 5</div>
+                    <h3 class="event-title">Community Service Day</h3>
+                    <p class="event-description">Give back to the community with MSU's day of service at local food banks and shelters in Palo Alto.</p>
+                </div>
+
+                <div class="event-widget">
+                    <div class="event-date">April 10-12</div>
+                    <h3 class="event-title">Eid al-Fitr Celebration</h3>
+                    <p class="event-description">Celebrate the end of Ramadan with Eid prayer, festival activities, food, and community gathering at Frost Amphitheater.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Get Involved Tab -->
+        <section id="get-involved-tab" class="tab-content">
+            <div class="widget-container">
+                <h2 class="section-title">Get Involved</h2>
+
+                <div class="involvement-widget">
+                    <div class="involvement-icon">🤝</div>
+                    <h3 class="involvement-title">Volunteer at Oak Lounge</h3>
+                    <p class="involvement-description">Help prepare and serve iftar meals on weekends at Oak Lounge. Whether you can cook, set up, serve, or clean up, we'd love to have you join our team of volunteers!</p>
+                    <a href="mailto:msu@stanford.edu?subject=Volunteer Interest - Oak Lounge" class="involvement-btn">Sign Up to Volunteer</a>
+                </div>
+
+                <div class="involvement-widget">
+                    <div class="involvement-icon">🏠</div>
+                    <h3 class="involvement-title">Host Students at Your Home</h3>
+                    <p class="involvement-description">Live in the Bay Area? Open your home to Stanford students for iftar and create meaningful connections. Share a meal, stories, and create a home away from home experience.</p>
+                    <a href="mailto:msu@stanford.edu?subject=Host Family Interest" class="involvement-btn">Become a Host</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Tab -->
+        <section id="education-tab" class="tab-content">
+            <div class="widget-container">
+                <h2 class="section-title">Nutritional Wellness</h2>
+
+                <div class="education-widget">
+                    <h3 class="education-title">🌅 Suhoor (Pre-Dawn Meal)</h3>
+                    <p class="education-content">
+                        <strong>Best foods for sustained energy:</strong>
+                    </p>
+                    <ul class="education-list">
+                        <li><strong>Complex Carbs:</strong> Oatmeal, whole grain bread, brown rice</li>
+                        <li><strong>Protein:</strong> Eggs, Greek yogurt, nuts, cheese</li>
+                        <li><strong>Hydration:</strong> Water, milk, coconut water</li>
+                        <li><strong>Fruits:</strong> Bananas, dates, berries</li>
+                    </ul>
+                    <p class="education-tip">💡 Tip: Eat slowly and avoid salty foods that increase thirst.</p>
+                </div>
+
+                <div class="education-widget">
+                    <h3 class="education-title">🌙 Iftar (Breaking Fast)</h3>
+                    <p class="education-content">
+                        <strong>Breaking your fast the healthy way:</strong>
+                    </p>
+                    <ul class="education-list">
+                        <li><strong>Start with:</strong> Dates and water (following the Sunnah)</li>
+                        <li><strong>First course:</strong> Soup or salad to ease digestion</li>
+                        <li><strong>Main meal:</strong> Balanced portions of protein, vegetables, and grains</li>
+                        <li><strong>Avoid:</strong> Overeating, excessive fried foods, and sugary drinks</li>
+                    </ul>
+                    <p class="education-tip">💡 Tip: Wait 10-15 minutes between dates and main meal.</p>
+                </div>
+
+                <div class="education-widget">
+                    <h3 class="education-title">💧 Staying Hydrated</h3>
+                    <ul class="education-list">
+                        <li>Drink 8-10 glasses of water between iftar and suhoor</li>
+                        <li>Avoid caffeine close to suhoor (causes dehydration)</li>
+                        <li>Include hydrating foods: watermelon, cucumber, lettuce</li>
+                        <li>Limit sugary drinks that can increase thirst</li>
+                    </ul>
+                </div>
+
+                <div class="education-widget">
+                    <h3 class="education-title">⚡ Energy Management</h3>
+                    <ul class="education-list">
+                        <li>Take short power naps (20-30 minutes) if needed</li>
+                        <li>Light exercise is beneficial but avoid intense workouts while fasting</li>
+                        <li>Prioritize sleep: aim for 7-8 hours</li>
+                        <li>Manage your schedule: don't overcommit during Ramadan</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resources Tab -->
+        <section id="resources-tab" class="tab-content">
+            <div class="widget-container">
+                <h2 class="section-title">Resources</h2>
+
+                <div class="resource-widget">
+                    <div class="resource-icon">💬</div>
+                    <h3 class="resource-title">MSU WhatsApp Announcements</h3>
+                    <p class="resource-description">Stay updated with daily announcements, event reminders, and community updates.</p>
+                    <a href="https://chat.whatsapp.com/stanford-msu" class="resource-btn" target="_blank">Join WhatsApp Chat</a>
+                </div>
+
+                <div class="resource-widget">
+                    <div class="resource-icon">🍽️</div>
+                    <h3 class="resource-title">Ramadan Meal Plan</h3>
+                    <p class="resource-description">Sign up for the special Ramadan meal plan to access iftar at campus dining halls throughout the month.</p>
+                    <a href="https://rde.stanford.edu/ramadan-meal-plan" class="resource-btn" target="_blank">Join Meal Plan</a>
+                </div>
+
+                <div class="resource-widget">
+                    <div class="resource-icon">📧</div>
+                    <h3 class="resource-title">Mailing List</h3>
+                    <p class="resource-description">Subscribe to our mailing list for weekly newsletters and important updates.</p>
+                    <a href="mailto:msu@stanford.edu?subject=Subscribe to Mailing List" class="resource-btn">Subscribe</a>
+                </div>
+
+                <div class="resource-widget">
+                    <div class="resource-icon">📝</div>
+                    <h3 class="resource-title">Anonymous Feedback</h3>
+                    <p class="resource-description">Share your thoughts, suggestions, or concerns anonymously to help us improve.</p>
+                    <a href="https://forms.gle/stanford-msu-feedback" class="resource-btn" target="_blank">Send Feedback</a>
+                </div>
+
+                <div class="resource-widget">
+                    <div class="resource-icon">✉️</div>
+                    <h3 class="resource-title">Contact Organizers</h3>
+                    <p class="resource-description">Have questions or need assistance? Reach out to our organizing team.</p>
+                    <a href="mailto:msu@stanford.edu?subject=Ramadan Program Inquiry" class="resource-btn">Email Us</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+        <p>Muslim Student Union at Stanford University</p>
+        <p>May Allah accept our fasts and prayers 🤲</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
-<img style="width: 50%;"src= "http://www.psdgraphics.com/wp-content/uploads/2015/06/painters-palette.jpg"/>
+</html>
